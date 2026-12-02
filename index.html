@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f6f5f1">
+  <title>Resource Library — Design & AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">R</span><span>resource<span class="brand-light">room</span></span></a>
+      <div class="side-label">LIBRARY</div>
+      <nav id="categoryNav" class="category-nav"></nav>
+      <div class="sidebar-bottom">
+        <div class="side-label">YOUR SPACE</div>
+        <button class="nav-item" data-filter="favorites"><span class="nav-icon">♡</span> Обране <span id="favCount" class="nav-count">0</span></button>
+        <div class="local-note"><span class="status-dot"></span><span>Збережено локально<br><small>Тільки на цьому пристрої</small></span></div>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <div class="breadcrumb">LIBRARY <span>/</span> <b>RESOURCES</b></div>
+        <div class="top-actions"><span class="date-label">YOUR CREATIVE TOOLKIT</span><button id="themeToggle" class="icon-button" title="Змінити тему">◐</button></div>
+      </header>
+      <section class="hero">
+        <div class="hero-copy"><div class="eyebrow"><span class="eyebrow-line"></span> CURATED DIRECTORY · 2026</div>
+          <h1>Find your next<br><em>creative tool.</em></h1>
+          <p>Колекція інструментів, ресурсів та натхнення для дизайнерів і тих, хто створює цифрові продукти.</p>
+          <div class="hero-meta"><span><b id="totalCount">0</b> ресурсів</span><i></i><span><b id="categoryCount">8</b> категорій</span><i></i><span>Постійно під рукою</span></div>
+        </div>
+        <div class="hero-art"><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-core">✳</div><span class="art-tag tag-one">DESIGN</span><span class="art-tag tag-two">IDEAS ↗</span><span class="art-tag tag-three">AI / TOOLS</span></div>
+      </section>
+      <section class="toolbar">
+        <div class="search-wrap"><span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="Пошук ресурсу, категорії або ключового слова…" autocomplete="off"><kbd>⌘ K</kbd></div>
+        <div class="toolbar-right"><button id="allFilter" class="filter-chip active">Усі ресурси</button><button id="favoritesFilter" class="filter-chip">♡ Обране</button><button id="sortButton" class="sort-button">A–Z <span>↕</span></button></div>
+      </section>
+      <div id="activeInfo" class="active-info"></div>
+      <section id="resourceSections" class="resource-sections"></section>
+      <footer><span>RESOURCE ROOM <b>·</b> PERSONAL DIRECTORY</span><span>Зроблено для власного користування <span class="footer-star">✳</span></span></footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body></html>
